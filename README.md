@@ -1,25 +1,22 @@
-<!-- gully-header:start -->
-<p align="center">
-  <a href="https://gullylabs.xyz">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/gully-labs-logotype-reversed.svg">
-      <img alt="Gully Labs" src=".github/assets/gully-labs-logotype-color.svg" width="300">
-    </picture>
-  </a>
-</p>
-
-<p align="center"><b>You Think It, We Ship It.</b></p>
-
-<p align="center">Animated landing-page UI components used on the Gully sites.</p>
+<!-- gully-header:start (generated: gully-labs/.github brand/readme, do not edit by hand) -->
+<a href="https://gullylabs.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/VengeanceUI-dark-narrow.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/VengeanceUI-light-narrow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/VengeanceUI-dark.svg">
+    <img alt="Gully Labs: VengeanceUI. Animated UI for the Gully sites. Animated landing-page UI components used on the Gully sites." src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/banners/VengeanceUI-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://gullylabs.xyz"><img src="https://img.shields.io/badge/gullylabs.xyz-3754A0?style=for-the-badge&labelColor=0E1C38&logo=googlechrome&logoColor=F1F3F8" alt="Website"></a>
-  <a href="https://docs.gullylabs.xyz"><img src="https://img.shields.io/badge/Docs-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=readthedocs&logoColor=6F8DDF" alt="Docs"></a>
-  <a href="https://discord.com/invite/tY2ErsNNBp"><img src="https://img.shields.io/badge/Discord-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=discord&logoColor=5865F2" alt="Discord"></a>
-  <a href="https://x.com/Gully_Labs"><img src="https://img.shields.io/badge/@Gully__Labs-0E1C38?style=for-the-badge&labelColor=0E1C38&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/site-dark.svg"><img alt="Website: gullylabs.xyz" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/site-light.svg" height="40"></picture></a>
+  <a href="https://docs.gullylabs.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/docs-dark.svg"><img alt="Docs" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/docs-light.svg" height="40"></picture></a>
+  <a href="https://x.com/Gully_Labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/x-dark.svg"><img alt="Gully Labs on X" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/x-light.svg" height="40"></picture></a>
+  <a href="https://t.me/GullyLabsNews"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/news-dark.svg"><img alt="Gully Labs news on Telegram" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/news-light.svg" height="40"></picture></a>
+  <a href="https://github.com/gully-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/github-dark.svg"><img alt="Gully Labs on GitHub" src="https://raw.githubusercontent.com/gully-labs/.github/main/brand/readme/buttons/labs/github-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><sub>A Gully Labs fork of <a href="https://github.com/Ashutoshx7/VengeanceUI">Ashutoshx7/VengeanceUI</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. It is used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by Ashutoshx7.</sub></p>
+<p align="center"><sub>A Gully Labs fork of <a href="https://github.com/Ashutoshx11/VengeanceUI">Ashutoshx11/VengeanceUI</a>, maintained by <a href="https://gullylabs.xyz">Gully Labs</a>. Used under its MIT licence; the upstream LICENSE, copyright and attribution notices are kept unchanged. The upstream README follows below as published. Not affiliated with or endorsed by Ashutoshx11.</sub></p>
 
 ---
 <!-- gully-header:end -->
